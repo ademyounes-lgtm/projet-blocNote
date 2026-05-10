@@ -1,0 +1,61 @@
+/* Notes Page Styles */
+.notes-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.notes-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.notes-header h1 {
+  margin: 0;
+  color: #333;
+  flex: 1;
+}
+
+.notes-header button {
+  margin-left: 20px;
+}
+
+.notes-page > .alert {
+  margin-bottom: 20px;
+}
+
+.notes-page > button {
+  margin-bottom: 20px;
+}
+
+.no-notes {
+  text-align: center;
+  color: #6c757d;
+  padding: 40px 20px;
+}
+
+@media (max-width: 768px) {
+  .notes-page {
+    padding: 10px;
+  }
+
+  .notes-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .notes-header h1 {
+    width: 100%;
+  }
+
+  .notes-header button {
+    width: 100%;
+    margin-left: 0;
+  }
+}
